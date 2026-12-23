@@ -16,7 +16,7 @@ Open-source desktop wallet and full node for the UNITUS (UIS) proof-of-work netw
 | <img src="assets/platform-macos.svg" alt="platform macOS"> | macOS 12 or later | [`unitus-wallet-v0.14.2.4-macos.dmg`](https://github.com/unitus-coin/unitus-wallet/releases/latest/download/unitus-wallet-v0.14.2.4-macos.dmg) |
 | <img src="assets/platform-linux.svg" alt="platform Linux"> | x64, Ubuntu 20.04 or later, or equivalent | [`unitus-wallet-v0.14.2.4-linux.zip`](https://github.com/unitus-coin/unitus-wallet/releases/latest/download/unitus-wallet-v0.14.2.4-linux.zip) |
 
-## SHA-256 checksums
+## SHA-256 checksums.
 <!-- SHA256-BEGIN -->
 | File | SHA-256 |
 | --- | --- |
